@@ -1,0 +1,58 @@
+# MEMORY.md — Estado del proyecto
+
+## Estado actual (2026-12-12)
+- Spec **001-recordatorios-basicos: aprobada e implementada** (T1–T12 hechas). `verificar.sh` en verde.
+- Pendiente: las pruebas manuales en el iPhone físico. Firma ya configurada (equipo WVFGV5D7N2, automática).
+- **Spec 002-sonidos-e-icono: aprobada e implementada** (T1–T4). Sonidos `toma_aviso` (notificaciones y
+  recordatorio) y `toma_alarma` (alarmas) desde `sonidos/*.caf`; icono generado desde `recursos/logo.svg`
+  con `scripts/generar-icono.sh`. Sustituye RF-19, RF-20 y RNF-6 de la 001.
+- 002: sonidos e icono aceptados en el iPhone (2026-12-11); falta ver el recordatorio.
+- **Spec 003-nombre-arranque-y-estetica: implementada** (2026-12-12). Los cuatro cambios aceptados por el autor en su
+  iPhone: nombre "Toma al Día", cabecera propia (logo + nombre + "+"), paleta con los colores del logo (claro y
+  oscuro, contraste WCAG con test) y pantalla de arranque con animación del logo a la cabecera (≤ 1 s).
+- Siguiente paso: lo que el autor pida; pendiente solo la prueba del recordatorio "Abre Toma al Día…" (specs 001/002).
+
+## Decisiones tomadas
+- **Swift nativo, no .NET MAUI**: solo iPhone; se puede publicar en la App Store igual. AlarmKit,
+  las acciones de notificación, los widgets y el Watch son mucho más sencillos en nativo.
+- **Aviso configurable por medicamento**: notificación con sonido (UserNotifications) o alarma real
+  (AlarmKit, iOS 26, suena con el modo silencio y Concentración). No se piden Critical Alerts.
+- **Límite de 64 notificaciones pendientes en iOS**: se planifica una ventana móvil (~48 h) que se
+  replanifica al abrir la app, al marcar una toma, desde las acciones de la notificación y con
+  `BGAppRefreshTask`.
+- **Todo en español**, incluidos los identificadores (sin tildes ni eñes).
+- Principio 2 afinado: el andamiaje sin funcionalidad no necesita spec; la funcionalidad, sí.
+- `TomaAlDia.xcodeproj` lo genera xcodegen y no se versiona.
+- Cuenta Apple Developer de pago: equipo WVFGV5D7N2 en `project.yml`, firma automática; compila para
+  el iPhone del autor (iPhone 17).
+
+- La spec 001 se cerró sin más preguntas al usuario: él pidió resolver lo pendiente con lo aportado. Ya
+  no hay pantalla "Hoy" ni botones en el aviso; reprogramar = indicar la hora de la próxima toma.
+- Límite de alarmas de AlarmKit: existe (`AlarmError.maximumLimitReached`) pero no está documentado. Se
+  programan hasta 64 y, si el sistema corta antes, el recordatorio de RF-28 se adelanta.
+- Simulador: el diálogo de permiso de notificaciones sale al arrancar aunque la app no lo pida
+  (comprobado); no afecta a la app real.
+
+## Ideas para specs futuras
+- Después: historial y adherencia, días concretos y duración del tratamiento, stock de pastillas, widgets.
+- Decidido en la 001: la app **solo avisa**, no se marcan tomas. Las pautas cada N h siguen un horario
+  fijo; si te retrasas, pulsas "Reprogramar" ("Me la he tomado ahora" o eliges una hora). Hay
+  alternancia de 2 medicamentos (ibuprofeno/paracetamol cada H horas), y entra en la 001.
+- Decidido en la 001: el botón "Me la he tomado ahora" va también en el propio aviso. Sonido propio con voz
+  "Tómate la pastilla" y, si no se puede, el del sistema. Se acepta el aviso "Abre TomaAlDia".
+
+## Notas operativas
+- Instalar en el iPhone del autor: `xcodebuild … -destination 'platform=iOS,name=<nombre-del-iphone>' -allowProvisioningUpdates build`
+  y `xcrun devicectl device install app --device <id-del-iphone> <ruta .app>` (conserva los datos).
+- Hay un simulador "iPhone 17 Pro Max" (iOS 26.5) creado para probar pantallas grandes.
+- Capturas de animaciones: varias `simctl io screenshot` seguidas tras `simctl launch` y un montaje con AppKit.
+- `qlmanage` no sirve para PNG con transparencia (rellena de blanco): usar `scripts/renderizar-svg.swift`.
+- Al compilar, Xcode puede añadir claves al catálogo `InfoPlist.xcstrings` (p. ej. `CFBundleName`):
+  `comprobar-textos.swift` avisa si alguna dice "TomaAlDia".
+- **El autor no quiere commits por ahora** (no tiene repositorio remoto creado). Para poder deshacer, antes de cada
+  cambio se copian los archivos a `.copias/<tarea>/` (ignorada por git).
+- Tras cambiar el icono e instalar encima desde Xcode, las notificaciones del iPhone muestran el icono
+  vacío (caché de iOS) aunque la pantalla de inicio ya tenga el nuevo. Se arregla reiniciando el iPhone.
+  No borrar la app (se pierden los datos). Confirmado el 2026-12-11.
+- Si `xcodebuild test` falla con "Busy / Application failed preflight checks", el simulador no
+  estaba listo: `verificar.sh` ya espera con `simctl bootstatus -b`.

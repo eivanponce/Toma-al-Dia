@@ -1,0 +1,18 @@
+Copyright (c) 2026 Iván Ponce Caballero. Todos los derechos reservados.
+
+Este repositorio se publica únicamente para que su contenido pueda consultarse (por ejemplo, como
+muestra de trabajo). No se concede ninguna licencia sobre él.
+
+Salvo autorización previa y por escrito del titular, no está permitido copiar, modificar, distribuir,
+sublicenciar, publicar ni usar, total o parcialmente, el código fuente, la documentación, los sonidos
+(carpeta `sonidos/`), el logo y el icono (carpeta `recursos/` y `TomaAlDia/Assets.xcassets/`) ni ningún
+otro contenido de este repositorio, ni crear obras derivadas a partir de ellos, ni publicar en ninguna
+tienda de aplicaciones una app basada en ellos.
+
+Lo anterior no limita los derechos que las Condiciones de Servicio de GitHub conceden a sus usuarios
+para ver este repositorio y hacer un fork dentro de GitHub.
+
+EL CONTENIDO SE OFRECE "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO. Toma al Día es una herramienta de
+recordatorios: no es un producto sanitario ni sustituye el criterio de un profesional de la salud.
+
+Para solicitar permisos, abre una incidencia (issue) en este repositorio.

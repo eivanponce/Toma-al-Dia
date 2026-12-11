@@ -1,0 +1,14 @@
+# Constitución — TomaAlDia
+
+1. Stack mínimo: Swift + SwiftUI + SwiftData, iOS 26+, solo frameworks de Apple.
+   Cero dependencias de terceros: ni `project.yml` ni ningún `Package.swift` declaran paquetes externos.
+2. La spec manda: no se escribe código de funcionalidad sin una spec aprobada, y cada RF lo cubre
+   al menos un test o una prueba manual escrita. Cualquier cambio entra primero por la spec.
+3. Lógica separada de la interfaz: el motor de pautas y de avisos es Swift puro
+   (no importa SwiftUI, UIKit ni SwiftData) y recibe la fecha "ahora" como parámetro.
+4. Tests primero: toda lógica de negocio tiene tests de Swift Testing escritos
+   antes del código, y `./scripts/verificar.sh` pasa en verde antes de cerrar cada tarea.
+5. Los datos no salen del dispositivo: sin red, sin backend, sin cuentas ni analítica.
+   La app no usa URLSession y su etiqueta de privacidad es "No se recopilan datos".
+6. Todo en español: identificadores, comentarios, commits, specs, docs y textos de la app.
+   Los textos visibles van en un String Catalog, nunca escritos a mano en las vistas.

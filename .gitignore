@@ -1,0 +1,19 @@
+# Proyecto generado por xcodegen a partir de project.yml
+TomaAlDia.xcodeproj/
+
+# Xcode / SwiftPM
+DerivedData/
+build/
+.build/
+.swiftpm/
+xcuserdata/
+*.xcuserstate
+
+# macOS
+.DS_Store
+
+# Claude Code local
+.claude/settings.local.json
+
+# Copias de seguridad antes de cada cambio (el autor no quiere commits por ahora)
+.copias/

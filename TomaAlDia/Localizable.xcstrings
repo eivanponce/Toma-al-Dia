@@ -1,0 +1,996 @@
+{
+  "sourceLanguage": "es",
+  "strings": {
+    "accion.anadir": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadir"
+          }
+        }
+      }
+    },
+    "accion.cancelar": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
+          }
+        }
+      }
+    },
+    "accion.eliminar": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar"
+          }
+        }
+      }
+    },
+    "accion.eliminarAlternancia": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar alternancia"
+          }
+        }
+      }
+    },
+    "accion.eliminarMedicamento": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar medicamento"
+          }
+        }
+      }
+    },
+    "accion.guardar": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar"
+          }
+        }
+      }
+    },
+    "accion.nuevaAlternancia": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nueva alternancia"
+          }
+        }
+      }
+    },
+    "accion.nuevoMedicamento": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuevo medicamento"
+          }
+        }
+      }
+    },
+    "accion.quitar": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitar"
+          }
+        }
+      }
+    },
+    "accion.reprogramar": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reprogramar"
+          }
+        }
+      }
+    },
+    "alarma.detener": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detener"
+          }
+        }
+      }
+    },
+    "alarma.titulo %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tómate: %@"
+          }
+        }
+      }
+    },
+    "alternancia.descripcion %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alternos cada %lld h"
+          }
+        }
+      }
+    },
+    "alternancia.intervalo %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada %lld h entre una toma y la siguiente"
+          }
+        }
+      }
+    },
+    "alternancia.leToca": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le toca a"
+          }
+        }
+      }
+    },
+    "alternancia.primerMedicamento": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Primer medicamento"
+          }
+        }
+      }
+    },
+    "alternancia.quitar": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitar de la alternancia"
+          }
+        }
+      }
+    },
+    "alternancia.segundoMedicamento": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Segundo medicamento"
+          }
+        }
+      }
+    },
+    "app.titulo": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toma al Día"
+          }
+        }
+      }
+    },
+    "aviso.cuerpo %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Te toca tomar: %@"
+          }
+        }
+      }
+    },
+    "aviso.titulo": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tómate la pastilla"
+          }
+        }
+      }
+    },
+    "confirmar.eliminarAlternancia.mensaje %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se borrarán %@ y todos sus avisos."
+          }
+        }
+      }
+    },
+    "confirmar.eliminarAlternancia.mensaje %@ %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se borrarán %1$@, %2$@ y todos sus avisos."
+          }
+        }
+      }
+    },
+    "confirmar.eliminarAlternancia.titulo": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Eliminar la alternancia?"
+          }
+        }
+      }
+    },
+    "confirmar.eliminarMedicamento.mensaje %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se borrará %@ y todos sus avisos."
+          }
+        }
+      }
+    },
+    "confirmar.eliminarMedicamento.titulo": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Eliminar el medicamento?"
+          }
+        }
+      }
+    },
+    "confirmar.quitar.mensaje %@ %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se borrará %1$@ y la alternancia. Después tendrás que darle una pauta a %2$@; si no, también se borrará."
+          }
+        }
+      }
+    },
+    "confirmar.quitar.titulo": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Quitar de la alternancia?"
+          }
+        }
+      }
+    },
+    "error.demasiadasHoras": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Como máximo 12 horas al día."
+          }
+        }
+      }
+    },
+    "error.dosisDemasiadoLarga": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La dosis no puede tener más de 30 caracteres."
+          }
+        }
+      }
+    },
+    "error.horasRepetidas": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hay horas repetidas."
+          }
+        }
+      }
+    },
+    "error.intervaloFueraDeRango": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El intervalo está fuera del rango permitido."
+          }
+        }
+      }
+    },
+    "error.nombreDemasiadoLargo": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El nombre no puede tener más de 40 caracteres."
+          }
+        }
+      }
+    },
+    "error.nombreRepetido": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ya tienes un medicamento con ese nombre."
+          }
+        }
+      }
+    },
+    "error.nombreVacio": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribe el nombre del medicamento."
+          }
+        }
+      }
+    },
+    "error.nombresIgualesEnAlternancia": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los dos medicamentos no pueden llamarse igual."
+          }
+        }
+      }
+    },
+    "error.referenciaFueraDeRango %@ %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La hora debe estar entre %1$@ y %2$@."
+          }
+        }
+      }
+    },
+    "error.sinHoras": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añade al menos una hora."
+          }
+        }
+      }
+    },
+    "lista.alternancias": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alternancias"
+          }
+        }
+      }
+    },
+    "lista.medicamentos": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medicamentos"
+          }
+        }
+      }
+    },
+    "lista.proxima %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Próxima: %@"
+          }
+        }
+      }
+    },
+    "lista.proximaAlternancia %@ %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Próxima: %1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "medicamento.conDosis %@ %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ (%2$@)"
+          }
+        }
+      }
+    },
+    "medicamento.dosis": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dosis (opcional)"
+          }
+        }
+      }
+    },
+    "medicamento.nombre": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nombre"
+          }
+        }
+      }
+    },
+    "medicamento.seccion": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medicamento"
+          }
+        }
+      }
+    },
+    "medicamento.tipoAviso": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aviso"
+          }
+        }
+      }
+    },
+    "pauta.anadirHora": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadir hora"
+          }
+        }
+      }
+    },
+    "pauta.cadaDia": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada día"
+          }
+        }
+      }
+    },
+    "pauta.cadaDias %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada %lld días"
+          }
+        }
+      }
+    },
+    "pauta.cadaHora": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada hora"
+          }
+        }
+      }
+    },
+    "pauta.cadaHoras %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada %lld horas"
+          }
+        }
+      }
+    },
+    "pauta.cadaHoras.etiqueta %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada %lld h"
+          }
+        }
+      }
+    },
+    "pauta.cadaMes": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada mes"
+          }
+        }
+      }
+    },
+    "pauta.cadaMeses %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada %lld meses"
+          }
+        }
+      }
+    },
+    "pauta.cadaPeriodo.etiqueta %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada %lld"
+          }
+        }
+      }
+    },
+    "pauta.cadaSemana": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada semana"
+          }
+        }
+      }
+    },
+    "pauta.cadaSemanas %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada %lld semanas"
+          }
+        }
+      }
+    },
+    "pauta.diaria %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada día a las %@"
+          }
+        }
+      }
+    },
+    "pauta.hora %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hora %lld"
+          }
+        }
+      }
+    },
+    "pauta.primeraToma": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Primera toma"
+          }
+        }
+      }
+    },
+    "pauta.proximaToma": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Próxima toma"
+          }
+        }
+      }
+    },
+    "pauta.seccion": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pauta"
+          }
+        }
+      }
+    },
+    "pauta.tipo": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tipo"
+          }
+        }
+      }
+    },
+    "pauta.tipo.cadaHoras": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada N horas"
+          }
+        }
+      }
+    },
+    "pauta.tipo.cadaPeriodo": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada N días, semanas o meses"
+          }
+        }
+      }
+    },
+    "pauta.tipo.diaria": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diaria a horas fijas"
+          }
+        }
+      }
+    },
+    "pauta.unidad": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unidad"
+          }
+        }
+      }
+    },
+    "permisos.abrirAjustes": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir Ajustes"
+          }
+        }
+      }
+    },
+    "permisos.mensaje %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin permiso no podrán avisarte: %@."
+          }
+        }
+      }
+    },
+    "permisos.titulo": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faltan permisos"
+          }
+        }
+      }
+    },
+    "recordatorio.cuerpo": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre Toma al Día para seguir recibiendo los avisos."
+          }
+        }
+      }
+    },
+    "recordatorio.titulo": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toma al Día"
+          }
+        }
+      }
+    },
+    "reprogramar.explicacion": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indica a qué hora te toca la próxima toma. Las siguientes se calcularán a partir de ella."
+          }
+        }
+      }
+    },
+    "reprogramar.hora": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Próxima toma"
+          }
+        }
+      }
+    },
+    "reprogramar.leToca": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le toca a"
+          }
+        }
+      }
+    },
+    "rescate.explicacion %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La alternancia se ha borrado. Dale una pauta a %@ o se borrará al cancelar."
+          }
+        }
+      }
+    },
+    "tipoAviso.alarma": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alarma"
+          }
+        }
+      }
+    },
+    "tipoAviso.notificacion": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notificación"
+          }
+        }
+      }
+    },
+    "titulo.editarAlternancia": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar alternancia"
+          }
+        }
+      }
+    },
+    "titulo.editarMedicamento": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar medicamento"
+          }
+        }
+      }
+    },
+    "titulo.nuevaAlternancia": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nueva alternancia"
+          }
+        }
+      }
+    },
+    "titulo.nuevoMedicamento": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuevo medicamento"
+          }
+        }
+      }
+    },
+    "titulo.reprogramar": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reprogramar"
+          }
+        }
+      }
+    },
+    "titulo.rescate": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nueva pauta"
+          }
+        }
+      }
+    },
+    "unidad.dias": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Días"
+          }
+        }
+      }
+    },
+    "unidad.meses": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meses"
+          }
+        }
+      }
+    },
+    "unidad.semanas": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semanas"
+          }
+        }
+      }
+    },
+    "vacio.descripcion": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añade un medicamento o una alternancia y Toma al Día te avisará de cada toma."
+          }
+        }
+      }
+    },
+    "vacio.titulo": {
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin medicamentos"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

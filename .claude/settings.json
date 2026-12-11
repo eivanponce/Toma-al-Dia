@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./scripts/verificar.sh)",
+      "Bash(./scripts/verificar.sh:*)",
+      "Bash(SIMULADOR=* ./scripts/verificar.sh)",
+      "Bash(swift test:*)",
+      "Bash(swift build:*)",
+      "Bash(xcodegen generate:*)",
+      "Bash(xcodebuild:*)",
+      "Bash(xcrun simctl:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)"
+    ]
+  }
+}

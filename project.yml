@@ -1,0 +1,68 @@
+name: TomaAlDia
+options:
+  bundleIdPrefix: com.eivanponce
+  developmentLanguage: es
+  deploymentTarget:
+    iOS: "26.0"
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: WVFGV5D7N2
+    CODE_SIGN_STYLE: Automatic
+packages:
+  MotorDePautas:
+    path: MotorDePautas
+targets:
+  TomaAlDia:
+    type: application
+    platform: iOS
+    sources:
+      - path: TomaAlDia
+      # Sonidos del autor (spec 002): solo los CAF llegan a la app; los originales se quedan en sonidos/.
+      - path: sonidos
+        includes:
+          - "*.caf"
+        buildPhase: resources
+    dependencies:
+      - package: MotorDePautas
+    info:
+      path: TomaAlDia/Info.plist
+      properties:
+        NSAlarmKitUsageDescription: "Toma al Día usa alarmas para avisarte de tus tomas aunque el iPhone esté en silencio."
+        UIBackgroundModes: [fetch]
+        BGTaskSchedulerPermittedIdentifiers: [com.eivanponce.TomaAlDia.replanificar]
+        # Spec 003 (C2): pantalla de arranque con el logo centrado sobre el fondo de la app.
+        UILaunchScreen:
+          UIImageName: LogoArranque
+          UIColorName: Fondo
+          UIImageRespectsSafeAreaInsets: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.eivanponce.TomaAlDia
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: "Toma al Día"
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        TARGETED_DEVICE_FAMILY: "1"
+        SWIFT_EMIT_LOC_STRINGS: YES
+        LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+  TomaAlDiaTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [TomaAlDiaTests]
+    dependencies:
+      - target: TomaAlDia
+      - package: MotorDePautas
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  TomaAlDia:
+    build:
+      targets:
+        TomaAlDia: all
+        TomaAlDiaTests: [test]
+    test:
+      targets: [TomaAlDiaTests]
