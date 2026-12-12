@@ -10,7 +10,8 @@ final class EntornoApp {
     let permisos: Permisos
     let replanificador: Replanificador
 
-    var calendario: Calendar { Calendar.autoupdatingCurrent }
+    /// Calendario para calcular tomas (gregoriano, spec 004 RF-4b).
+    var calendario: Calendar { Calendario.deAvisos() }
 
     init(contexto: ModelContext, reloj: any Reloj = RelojDelSistema(),
          notificaciones: any ProgramadorDeNotificaciones = NotificacionesDelSistema(),

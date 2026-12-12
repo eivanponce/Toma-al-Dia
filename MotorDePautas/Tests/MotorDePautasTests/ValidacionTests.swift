@@ -80,3 +80,27 @@ struct ValidacionTests {
         #expect(Validacion.validarAlternancia(bien, nombres: ["Ibuprofeno", "ibuprofeno "], ahora: ahora) == [.nombresIgualesEnAlternancia])
     }
 }
+
+@Suite("Validación según el idioma (spec 004, RF-6c)")
+struct ValidacionIdiomaTests {
+    @Test("En turco, «ILAÇ» y «ılaç» son el mismo nombre; en español, no")
+    func turco() {
+        let turco = Locale(identifier: "tr_TR")
+        #expect(Validacion.validarDatos(nombre: "ılaç", dosis: nil, otrosNombres: ["ILAÇ"], locale: turco) == [.nombreRepetido])
+        #expect(Validacion.validarDatos(nombre: "ılaç", dosis: nil, otrosNombres: ["ILAÇ"], locale: Locale(identifier: "es_ES")).isEmpty)
+    }
+
+    @Test("Los nombres de un aviso agrupado se ordenan según el idioma")
+    func ordenSegunIdioma() {
+        let z = medicamento("Zink"), o = medicamento("Örtte")
+        let diaria = Pauta.diaria(horas: [HoraDelDia(hora: 8, minuto: 0)])
+        let ahora = fecha("2026-01-10 07:30")
+        func nombres(_ locale: Locale) -> [String] {
+            Planificador.planificar(entradas: [.medicamento(z, diaria), .medicamento(o, diaria)], ahora: ahora,
+                                    calendario: calendarioMadrid(), horizonte: 3600, locale: locale)
+                .avisos.first?.medicamentos.map(\.nombre) ?? []
+        }
+        #expect(nombres(Locale(identifier: "sv_SE")) == ["Zink", "Örtte"]) // en sueco, Ö va después de Z
+        #expect(nombres(Locale(identifier: "es_ES")) == ["Örtte", "Zink"])
+    }
+}

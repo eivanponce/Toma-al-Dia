@@ -35,7 +35,8 @@ public enum Planificador {
 
     public static func planificar(entradas: [EntradaDePlan], ahora: Date, calendario: Calendar,
                                   horizonte: TimeInterval = horizonte,
-                                  maximos: [TipoAviso: Int] = maximos) -> PlanDeAvisos {
+                                  maximos: [TipoAviso: Int] = maximos,
+                                  locale: Locale = Validacion.localePorDefecto) -> PlanDeAvisos {
         let fin = ahora.addingTimeInterval(horizonte)
         var tomas: [(instante: Date, medicamento: DatosMedicamento)] = []
         for entrada in entradas {
@@ -57,8 +58,9 @@ public enum Planificador {
         let grupos = Dictionary(grouping: tomas) { Clave(instante: truncarAlMinuto($0.instante, calendario: calendario), tipo: $0.medicamento.tipo) }
         let todos = grupos.map { clave, tomas in
             AvisoPlanificado(instante: clave.instante, tipo: clave.tipo,
+                             // Orden alfabético según el idioma (spec 004, RF-6c).
                              medicamentos: tomas.map(\.medicamento).sorted {
-                                 Validacion.claveDeComparacion($0.nombre) < Validacion.claveDeComparacion($1.nombre)
+                                 $0.nombre.compare($1.nombre, options: [.caseInsensitive], range: nil, locale: locale) == .orderedAscending
                              })
         }.sorted { ($0.instante, $0.tipo == .notificacion ? 0 : 1) < ($1.instante, $1.tipo == .notificacion ? 0 : 1) }
 

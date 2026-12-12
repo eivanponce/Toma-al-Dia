@@ -82,8 +82,17 @@ Este proyecto no es web: no se usa Chrome DevTools.
   modo silencio activado, Concentración activada y app cerrada. Si no se puede ejecutar, se marca
   PENDIENTE: no se da por probada.
 
+## Idiomas (spec 004)
+- La app está en 31 idiomas: español (base) y en, pt-BR, fr, de, it, ca, zh-Hans, zh-Hant, ja, ko, uk, ru, pl, cs, sk, hr,
+  ro, nl, sv, da, nb, fi, el, hu, tr, hi, id, ms, th, vi. Inglés es el idioma de reserva (`DEVELOPMENT_LANGUAGE = en`).
+- **Todo texto nuevo se traduce a los 31 idiomas en la misma tarea**; `comprobar-textos.swift` falla si falta alguno
+  (también si Xcode añade sola una clave). Los textos con cantidad usan variaciones de plural del catálogo.
+- Fechas y horas: se calculan con `Calendario.deAvisos()` (gregoriano) y se muestran con `Textos` (idioma, región y
+  calendario del usuario). Nunca fijar un `Locale` en las vistas.
+- Capturas en todos los idiomas: `./scripts/capturas-idiomas.sh [carpeta]` (usa `-AppleLanguages`/`-AppleLocale`).
+
 ## Idioma y estilo
-- Todo en español (constitución, principio 6): tipos, funciones, variables, comentarios, commits y docs.
+- Código en español (constitución, principio 6): tipos, funciones, variables, comentarios, commits y docs.
 - Identificadores sin tildes ni eñes: `Medicamento`, `proximaToma`, `anio`, `PlanificadorDeAvisos`.
   Las palabras clave de Swift y las APIs de Apple siguen en inglés.
 - Textos visibles: el literal de `Text("clave")` es una clave de `Localizable.xcstrings` con el

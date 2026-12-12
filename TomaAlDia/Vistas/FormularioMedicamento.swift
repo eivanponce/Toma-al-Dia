@@ -31,7 +31,7 @@ struct FormularioMedicamento: View {
         self.modo = modo
         self.alReprogramar = alReprogramar
         self.ahora = ahora
-        let calendario = Calendar.autoupdatingCurrent
+        let calendario = Calendario.deAvisos()
         switch modo {
         case .nuevo:
             _pauta = State(initialValue: EstadoPauta(ahora: ahora, calendario: calendario))
@@ -149,7 +149,7 @@ struct FormularioMedicamento: View {
         let otros = todos.filter { $0.id != medicamentoExistente?.id }.map(\.nombre)
         let nuevaPauta = pauta.pauta(calendario: calendario)
         let dosisLimpia = Validacion.normalizarNombre(dosis)
-        errores = Validacion.validarDatos(nombre: nombre, dosis: dosisLimpia, otrosNombres: otros)
+        errores = Validacion.validarDatos(nombre: nombre, dosis: dosisLimpia, otrosNombres: otros, locale: .autoupdatingCurrent)
             + Validacion.validarPauta(nuevaPauta, ahora: ahoraReal, calendario: calendario)
         guard errores.isEmpty else { return }
 

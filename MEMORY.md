@@ -10,7 +10,16 @@
 - **Spec 003-nombre-arranque-y-estetica: implementada** (2026-12-12). Los cuatro cambios aceptados por el autor en su
   iPhone: nombre "Toma al Día", cabecera propia (logo + nombre + "+"), paleta con los colores del logo (claro y
   oscuro, contraste WCAG con test) y pantalla de arranque con animación del logo a la cabecera (≤ 1 s).
-- Siguiente paso: lo que el autor pida; pendiente solo la prueba del recordatorio "Abre Toma al Día…" (specs 001/002).
+- **Hoja de ruta para publicar** (decidida el 2026-12-12): 004 idiomas → 005 propinas → 006 publicación en la App Store.
+  - Negocio: app **gratis + "invítame a un café"** (propinas con compras de Apple: 0,99 / 2,99 / 4,99 €). Más adelante,
+    funciones Pro a 1 € cada una o "Pro completo" a ~3,49 € con todas las futuras. Sin anuncios ni suscripción.
+  - Idiomas: "todos los posibles". Primera tanda: inglés, portugués, francés, alemán, italiano, chino, japonés,
+    ucraniano y ruso (plurales y fechas según el idioma del iPhone); RTL y resto en una segunda tanda.
+  - Categoría: Salud y forma física. Soporte y política de privacidad en GitHub Pages (sin exponer el email).
+  - Constitución, principio 6 cambiado: código y docs en español; app multiidioma con el español como base.
+  - Los sonidos son solo tonos: valen para todos los idiomas.
+- **Spec 004-idiomas: implementada** (2026-12-12), pendiente de las pruebas del autor en su iPhone: 31 idiomas, inglés de
+  reserva, nombres traducidos (ru «Пора принять» y el «Ώρα χαπιού» cambiados por ancho), plurales y cálculo gregoriano.
 
 ## Decisiones tomadas
 - **Swift nativo, no .NET MAUI**: solo iPhone; se puede publicar en la App Store igual. AlarmKit,
@@ -42,6 +51,8 @@
   "Tómate la pastilla" y, si no se puede, el del sistema. Se acepta el aviso "Abre TomaAlDia".
 
 ## Notas operativas
+- Traducciones: se generaron con un script temporal (lista ordenada de textos por idioma); las de futuras specs se
+  añaden directamente a los catálogos. El simulador iPhone 17 tiene idioma es-ES (se cambió temporalmente para medir).
 - Instalar en el iPhone del autor: `xcodebuild … -destination 'platform=iOS,name=<nombre-del-iphone>' -allowProvisioningUpdates build`
   y `xcrun devicectl device install app --device <id-del-iphone> <ruta .app>` (conserva los datos).
 - Hay un simulador "iPhone 17 Pro Max" (iOS 26.5) creado para probar pantallas grandes.

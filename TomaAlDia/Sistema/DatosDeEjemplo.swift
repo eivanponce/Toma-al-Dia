@@ -6,7 +6,7 @@ import SwiftData
 enum DatosDeEjemplo {
     @MainActor
     static func cargar(en contexto: ModelContext, ahora: Date) {
-        let calendario = Calendar.autoupdatingCurrent
+        let calendario = Calendario.deAvisos()
         let referencia = truncarAlMinuto(ahora, calendario: calendario).addingTimeInterval(-3600)
 
         let omeprazol = Medicamento(nombre: "Omeprazol", dosis: "20 mg", tipoAviso: .notificacion, creado: ahora)

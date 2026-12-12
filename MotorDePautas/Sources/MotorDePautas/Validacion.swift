@@ -27,19 +27,24 @@ public enum Validacion {
         nombre.trimmingCharacters(in: .whitespacesAndNewlines)
     }
 
-    /// Clave para comparar nombres sin distinguir mayúsculas ni tildes.
-    public static func claveDeComparacion(_ nombre: String) -> String {
-        normalizarNombre(nombre).folding(options: [.caseInsensitive, .diacriticInsensitive], locale: Locale(identifier: "es_ES"))
+    /// Idioma por defecto de las comparaciones (el idioma base de la app).
+    public static let localePorDefecto = Locale(identifier: "es_ES")
+
+    /// Clave para comparar nombres sin distinguir mayúsculas ni tildes, con las reglas del idioma
+    /// recibido (spec 004, RF-6c: en turco, «I» y «ı» son la misma letra).
+    public static func claveDeComparacion(_ nombre: String, locale: Locale = localePorDefecto) -> String {
+        normalizarNombre(nombre).folding(options: [.caseInsensitive, .diacriticInsensitive], locale: locale)
     }
 
-    public static func validarDatos(nombre: String, dosis: String?, otrosNombres: [String]) -> [ErrorDeValidacion] {
+    public static func validarDatos(nombre: String, dosis: String?, otrosNombres: [String],
+                                    locale: Locale = localePorDefecto) -> [ErrorDeValidacion] {
         var errores: [ErrorDeValidacion] = []
         let limpio = normalizarNombre(nombre)
         if limpio.isEmpty {
             errores.append(.nombreVacio)
         } else if limpio.count > longitudMaximaNombre {
             errores.append(.nombreDemasiadoLargo)
-        } else if otrosNombres.map(claveDeComparacion).contains(claveDeComparacion(limpio)) {
+        } else if otrosNombres.map({ claveDeComparacion($0, locale: locale) }).contains(claveDeComparacion(limpio, locale: locale)) {
             errores.append(.nombreRepetido)
         }
         if let dosis, normalizarNombre(dosis).count > longitudMaximaDosis {
@@ -64,10 +69,11 @@ public enum Validacion {
         }
     }
 
-    public static func validarAlternancia(_ alternancia: PautaAlternancia, nombres: [String], ahora: Date) -> [ErrorDeValidacion] {
+    public static func validarAlternancia(_ alternancia: PautaAlternancia, nombres: [String], ahora: Date,
+                                          locale: Locale = localePorDefecto) -> [ErrorDeValidacion] {
         var errores: [ErrorDeValidacion] = []
         if nombres.count == 2, !normalizarNombre(nombres[0]).isEmpty,
-           claveDeComparacion(nombres[0]) == claveDeComparacion(nombres[1]) {
+           claveDeComparacion(nombres[0], locale: locale) == claveDeComparacion(nombres[1], locale: locale) {
             errores.append(.nombresIgualesEnAlternancia)
         }
         guard rangoAlternancia.contains(alternancia.intervaloHoras) else { return errores + [.intervaloFueraDeRango] }

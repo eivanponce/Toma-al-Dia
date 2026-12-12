@@ -89,12 +89,13 @@ struct EditorDePauta: View {
                 }
             case .cadaHoras:
                 Stepper(value: $estado.cadaHoras, in: Validacion.rangoCadaHoras) {
-                    Text("pauta.cadaHoras.etiqueta \(estado.cadaHoras)")
+                    Text("pauta.cadaHoras \(estado.cadaHoras)")
                 }
                 selectorDeReferencia
             case .cadaPeriodo:
                 Stepper(value: $estado.cadaPeriodo, in: Validacion.rangoPeriodo) {
-                    Text("pauta.cadaPeriodo.etiqueta \(estado.cadaPeriodo)")
+                    // Frase completa con la unidad elegida (spec 004, RF-6b).
+                    Text(verbatimNombre: Textos.cadaPeriodo(estado.cadaPeriodo, estado.unidad))
                 }
                 Picker("pauta.unidad", selection: $estado.unidad) {
                     Text("unidad.dias").tag(UnidadPeriodo.dias)

@@ -33,6 +33,9 @@ targets:
         NSAlarmKitUsageDescription: "Toma al Día usa alarmas para avisarte de tus tomas aunque el iPhone esté en silencio."
         UIBackgroundModes: [fetch]
         BGTaskSchedulerPermittedIdentifiers: [com.eivanponce.TomaAlDia.replanificar]
+        # Spec 004 (RF-2): inglés como idioma de reserva; el catálogo sigue teniendo el español como base.
+        CFBundleDevelopmentRegion: en
+        CFBundleAllowMixedLocalizations: false
         # Spec 003 (C2): pantalla de arranque con el logo centrado sobre el fondo de la app.
         UILaunchScreen:
           UIImageName: LogoArranque
@@ -41,6 +44,8 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.eivanponce.TomaAlDia
+        # Spec 004 (RF-2): idioma de reserva inglés. Los catálogos mantienen el español como idioma fuente.
+        DEVELOPMENT_LANGUAGE: en
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_CFBundleDisplayName: "Toma al Día"

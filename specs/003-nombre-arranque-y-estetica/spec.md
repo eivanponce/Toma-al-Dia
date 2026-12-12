@@ -1,6 +1,9 @@
 # Spec 003 — Nombre, arranque y estética
 Estado: implementada
 
+> RF-1 y RF-2 quedan sustituidos por la spec 004 para los idiomas distintos del español: el nombre bajo el
+> icono y en la cabecera es el traducido (anexo A de la 004). En español sigue siendo "Toma al Día".
+
 ## Contexto y objetivo
 Tras usar la app en el iPhone, el autor ha detectado unos detalles que la hacen parecer menos acabada:
 - el nombre aparece como "TomaAlDia" en lugar de "Toma al Día";

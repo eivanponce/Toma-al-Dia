@@ -20,7 +20,7 @@ struct VistaReprogramar: View {
     init(objetivo: Objetivo, ahora: Date = .now) {
         self.objetivo = objetivo
         self.ahora = ahora
-        let calendario = Calendar.autoupdatingCurrent
+        let calendario = Calendario.deAvisos()
         // RF-30: el minuto actual ya puesto.
         _fecha = State(initialValue: truncarAlMinuto(ahora, calendario: calendario))
         if case .alternancia(let alternancia) = objetivo {

@@ -10,5 +10,6 @@
    antes del código, y `./scripts/verificar.sh` pasa en verde antes de cerrar cada tarea.
 5. Los datos no salen del dispositivo: sin red, sin backend, sin cuentas ni analítica.
    La app no usa URLSession y su etiqueta de privacidad es "No se recopilan datos".
-6. Todo en español: identificadores, comentarios, commits, specs, docs y textos de la app.
-   Los textos visibles van en un String Catalog, nunca escritos a mano en las vistas.
+6. Idioma: identificadores, comentarios, commits, specs y docs en español. Los textos visibles
+   de la app van en los catálogos de textos, con el español como idioma base y sus traducciones;
+   nunca escritos a mano en las vistas.

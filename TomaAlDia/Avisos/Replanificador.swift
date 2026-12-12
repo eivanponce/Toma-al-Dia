@@ -17,7 +17,7 @@ final class Replanificador {
          notificaciones: any ProgramadorDeNotificaciones,
          alarmas: any ProgramadorDeAlarmas,
          reloj: any Reloj,
-         calendario: @escaping () -> Calendar = { Calendar.autoupdatingCurrent }) {
+         calendario: @escaping () -> Calendar = { Calendario.deAvisos() }) {
         self.contexto = contexto
         self.notificaciones = notificaciones
         self.alarmas = alarmas
@@ -41,7 +41,7 @@ final class Replanificador {
         let alternancias = (try? contexto.fetch(FetchDescriptor<Alternancia>())) ?? []
         let ahora = reloj.ahora()
         let plan = Planificador.planificar(entradas: Conversion.entradas(medicamentos: medicamentos, alternancias: alternancias),
-                                           ahora: ahora, calendario: calendario())
+                                           ahora: ahora, calendario: calendario(), locale: .autoupdatingCurrent)
         let avisosDeAlarma = plan.avisos.filter { $0.tipo == .alarma }
         let avisosDeNotificacion = plan.avisos.filter { $0.tipo == .notificacion }
 

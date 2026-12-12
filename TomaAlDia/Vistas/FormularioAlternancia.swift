@@ -41,7 +41,7 @@ struct FormularioAlternancia: View {
         self.alQuitar = alQuitar
         self.alReprogramar = alReprogramar
         self.ahora = ahora
-        let calendario = Calendar.autoupdatingCurrent
+        let calendario = Calendario.deAvisos()
         switch modo {
         case .nueva:
             _datos = State(initialValue: [DatosEditables(), DatosEditables()])
@@ -156,14 +156,14 @@ struct FormularioAlternancia: View {
         var nuevos: [Int: [ErrorDeValidacion]] = [:]
         for indice in 0..<2 {
             let resultado = Validacion.validarDatos(nombre: datos[indice].nombre,
-                                                    dosis: Validacion.normalizarNombre(datos[indice].dosis), otrosNombres: otros)
+                                                    dosis: Validacion.normalizarNombre(datos[indice].dosis), otrosNombres: otros, locale: .autoupdatingCurrent)
             if !resultado.isEmpty { nuevos[indice] = resultado }
         }
         let pauta = PautaAlternancia(intervaloHoras: intervaloHoras,
                                      referencia: truncarAlMinuto(referencia, calendario: calendario),
                                      ordenQueEmpieza: ordenQueEmpieza)
         errores = nuevos
-        erroresGenerales = Validacion.validarAlternancia(pauta, nombres: datos.map(\.nombre), ahora: ahoraReal)
+        erroresGenerales = Validacion.validarAlternancia(pauta, nombres: datos.map(\.nombre), ahora: ahoraReal, locale: .autoupdatingCurrent)
         guard errores.isEmpty, erroresGenerales.isEmpty else { return }
 
         let alternancia: Alternancia
