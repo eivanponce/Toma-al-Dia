@@ -9,6 +9,8 @@ final class EntornoApp {
     let reloj: any Reloj
     let permisos: Permisos
     let replanificador: Replanificador
+    /// Spec 005: apoyo con propinas.
+    let propinas: ModeloPropinas
 
     /// Calendario para calcular tomas (gregoriano, spec 004 RF-4b).
     var calendario: Calendar { Calendario.deAvisos() }
@@ -19,6 +21,9 @@ final class EntornoApp {
         self.reloj = reloj
         self.permisos = Permisos()
         self.replanificador = Replanificador(contexto: contexto, notificaciones: notificaciones, alarmas: alarmas, reloj: reloj)
+        self.propinas = ModeloPropinas(tienda: TiendaStoreKit())
+        // RF-7 y RF-10: recoger propinas aprobadas más tarde o sin terminar desde el arranque.
+        self.propinas.empezarAEscuchar()
     }
 
     /// Al abrir la app o volver a primer plano (RF-24, RF-25, RF-27).

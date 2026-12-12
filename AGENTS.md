@@ -111,6 +111,13 @@ Este proyecto no es web: no se usa Chrome DevTools.
 - El nombre visible de la app es "Toma al Día" (catálogos). El identificador `com.eivanponce.TomaAlDia` y los
   nombres internos no cambian: cambiar el identificador haría perder los datos.
 
+## Propinas (spec 005)
+- StoreKit 2 en `TomaAlDia/Propinas/` (`TiendaStoreKit` real, `ModeloPropinas` con los estados). Cuatro consumibles:
+  `com.eivanponce.TomaAlDia.propina.{cafe,cafeYCruasan,comida,granApoyo}`.
+- Compras de prueba: `TomaAlDiaTests/Propinas.storekit`, usado por el esquema al ejecutar desde Xcode (⌘R).
+- `TiendaStoreKitTests` está desactivado: con xcodebuild, `SKTestSession` falla en este entorno (SKInternalErrorDomain 3).
+- Textos: hablar de "invitar" y "apoyo", nunca de "donación" ni de "compra". Nada de enlaces a otros pagos en la app.
+
 ## Privacidad
-- Sin red: prohibido `URLSession`, SDKs de analítica o de crash reporting y cualquier capability de red.
+- Sin red propia: prohibido `URLSession`, SDKs de analítica o de crash reporting. Solo StoreKit (lo gestiona Apple).
 - Los datos (medicamentos e historial) viven solo en SwiftData, en el dispositivo.

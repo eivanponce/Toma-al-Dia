@@ -10,7 +10,7 @@
 - **Spec 003-nombre-arranque-y-estetica: implementada** (2026-12-12). Los cuatro cambios aceptados por el autor en su
   iPhone: nombre "Toma al Día", cabecera propia (logo + nombre + "+"), paleta con los colores del logo (claro y
   oscuro, contraste WCAG con test) y pantalla de arranque con animación del logo a la cabecera (≤ 1 s).
-- **Hoja de ruta para publicar** (decidida el 2026-12-12): 004 idiomas → 005 propinas → 006 publicación en la App Store.
+- **Hoja de ruta para publicar** (decidida el 2026-12-12): 004 idiomas ✅ → 005 propinas ✅ → 006 publicación en la App Store (siguiente).
   - Negocio: app **gratis + "invítame a un café"** (propinas con compras de Apple: 0,99 / 2,99 / 4,99 €). Más adelante,
     funciones Pro a 1 € cada una o "Pro completo" a ~3,49 € con todas las futuras. Sin anuncios ni suscripción.
   - Idiomas: "todos los posibles". Primera tanda: inglés, portugués, francés, alemán, italiano, chino, japonés,
@@ -18,6 +18,9 @@
   - Categoría: Salud y forma física. Soporte y política de privacidad en GitHub Pages (sin exponer el email).
   - Constitución, principio 6 cambiado: código y docs en español; app multiidioma con el español como base.
   - Los sonidos son solo tonos: valen para todos los idiomas.
+- **Spec 005-propinas: implementada y probada por el autor** (2026-12-12) desde Xcode con compras de prueba (2026-12-12): línea fija abajo "☕ Invítame a un café" (tras invitar, "❤️ Gracias por tu
+  apoyo"), hoja con 4 importes (0,99 / 2,99 / 4,99 / 9,99 €) con el pago de Apple; nada de Bizum/PayPal dentro de la
+  app (Apple no lo permite; fuera de la app sí). Principio 5 de la constitución ya ajustado (compras con StoreKit).
 - **Spec 004-idiomas: implementada** (2026-12-12), pendiente de las pruebas del autor en su iPhone: 31 idiomas, inglés de
   reserva, nombres traducidos (ru «Пора принять» y el «Ώρα χαπιού» cambiados por ancho), plurales y cálculo gregoriano.
 
@@ -51,6 +54,11 @@
   "Tómate la pastilla" y, si no se puede, el del sistema. Se acepta el aviso "Abre TomaAlDia".
 
 ## Notas operativas
+- **Xcode 26 exige `.storekit` en formato versión 5** (con `appPolicies` y más ajustes); con versiones anteriores lo
+  abre como texto, el esquema queda en "None" y StoreKit devuelve 0 productos sin error. Ruta del esquema: `../../` (por defecto de xcodegen).
+- `SKTestSession` no funciona con xcodebuild aquí (SKInternalErrorDomain 3, 0 productos): las propinas reales se prueban
+  a mano desde Xcode con `Propinas.storekit` y en TestFlight.
+- En macOS no hay `timeout`: usar `perl -e 'alarm shift; exec @ARGV' 240 comando`.
 - Traducciones: se generaron con un script temporal (lista ordenada de textos por idioma); las de futuras specs se
   añaden directamente a los catálogos. El simulador iPhone 17 tiene idioma es-ES (se cambió temporalmente para medir).
 - Instalar en el iPhone del autor: `xcodebuild … -destination 'platform=iOS,name=<nombre-del-iphone>' -allowProvisioningUpdates build`

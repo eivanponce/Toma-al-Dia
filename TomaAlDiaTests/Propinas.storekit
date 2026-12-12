@@ -1,0 +1,99 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "es_ES",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
+  "identifier" : "8E3B1F27",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "0.99",
+      "familyShareable" : false,
+      "internalID" : "6745000001",
+      "localizations" : [
+        {
+          "description" : "Propina: Café",
+          "displayName" : "Café",
+          "locale" : "es_ES"
+        }
+      ],
+      "productID" : "com.eivanponce.TomaAlDia.propina.cafe",
+      "referenceName" : "Propina Café",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "2.99",
+      "familyShareable" : false,
+      "internalID" : "6745000002",
+      "localizations" : [
+        {
+          "description" : "Propina: Café y cruasán",
+          "displayName" : "Café y cruasán",
+          "locale" : "es_ES"
+        }
+      ],
+      "productID" : "com.eivanponce.TomaAlDia.propina.cafeYCruasan",
+      "referenceName" : "Propina Café y cruasán",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "4.99",
+      "familyShareable" : false,
+      "internalID" : "6745000003",
+      "localizations" : [
+        {
+          "description" : "Propina: Comida",
+          "displayName" : "Comida",
+          "locale" : "es_ES"
+        }
+      ],
+      "productID" : "com.eivanponce.TomaAlDia.propina.comida",
+      "referenceName" : "Propina Comida",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "9.99",
+      "familyShareable" : false,
+      "internalID" : "6745000004",
+      "localizations" : [
+        {
+          "description" : "Propina: Gran apoyo",
+          "displayName" : "Gran apoyo",
+          "locale" : "es_ES"
+        }
+      ],
+      "productID" : "com.eivanponce.TomaAlDia.propina.granApoyo",
+      "referenceName" : "Propina Gran apoyo",
+      "type" : "Consumable"
+    }
+  ],
+  "settings" : {
+    "_askToBuyEnabled" : false,
+    "_billingGracePeriodEnabled" : false,
+    "_billingIssuesEnabled" : false,
+    "_disableDialogs" : false,
+    "_failTransactionsEnabled" : false,
+    "_locale" : "es_ES",
+    "_renewalBillingIssuesEnabled" : false,
+    "_storefront" : "ESP",
+    "_storeKitErrors" : [
+
+    ],
+    "_timeRate" : 0
+  },
+  "subscriptionGroups" : [
+
+  ],
+  "version" : {
+    "major" : 5,
+    "minor" : 0
+  }
+}

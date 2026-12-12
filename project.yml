@@ -56,7 +56,11 @@ targets:
   TomaAlDiaTests:
     type: bundle.unit-test
     platform: iOS
-    sources: [TomaAlDiaTests]
+    sources:
+      - path: TomaAlDiaTests
+      # Configuración de compras de prueba (spec 005): copiada al paquete de tests para SKTestSession.
+      - path: TomaAlDiaTests/Propinas.storekit
+        buildPhase: resources
     dependencies:
       - target: TomaAlDia
       - package: MotorDePautas
@@ -69,5 +73,8 @@ schemes:
       targets:
         TomaAlDia: all
         TomaAlDiaTests: [test]
+    run:
+      # Spec 005: al ejecutar desde Xcode, las propinas usan compras de prueba (sin dinero real).
+      storeKitConfiguration: TomaAlDiaTests/Propinas.storekit
     test:
       targets: [TomaAlDiaTests]

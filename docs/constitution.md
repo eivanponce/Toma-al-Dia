@@ -8,8 +8,9 @@
    (no importa SwiftUI, UIKit ni SwiftData) y recibe la fecha "ahora" como parámetro.
 4. Tests primero: toda lógica de negocio tiene tests de Swift Testing escritos
    antes del código, y `./scripts/verificar.sh` pasa en verde antes de cerrar cada tarea.
-5. Los datos no salen del dispositivo: sin red, sin backend, sin cuentas ni analítica.
-   La app no usa URLSession y su etiqueta de privacidad es "No se recopilan datos".
+5. Los datos no salen del dispositivo: sin red propia, sin backend, sin cuentas ni analítica.
+   La app no usa URLSession; lo único que se comunica es lo que Apple hace por ella (las compras
+   dentro de la app con StoreKit). Su etiqueta de privacidad es "No se recopilan datos".
 6. Idioma: identificadores, comentarios, commits, specs y docs en español. Los textos visibles
    de la app van en los catálogos de textos, con el español como idioma base y sus traducciones;
    nunca escritos a mano en las vistas.

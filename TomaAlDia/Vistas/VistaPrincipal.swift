@@ -11,6 +11,7 @@ enum Hoja: Identifiable {
     case editarAlternancia(Alternancia)
     case reprogramarMedicamento(Medicamento)
     case reprogramarAlternancia(Alternancia)
+    case propinas
 
     var id: String {
         switch self {
@@ -21,6 +22,7 @@ enum Hoja: Identifiable {
         case .editarAlternancia(let a): "editarAlternancia-\(a.id)"
         case .reprogramarMedicamento(let m): "reprogramar-\(m.id)"
         case .reprogramarAlternancia(let a): "reprogramarAlternancia-\(a.id)"
+        case .propinas: "propinas"
         }
     }
 }
@@ -64,6 +66,11 @@ struct VistaPrincipal: View {
                          logoVisible: !animandoArranque || opacidadLogoArranque == 0,
                          textosVisibles: contenidoVisible,
                          alMedirLogo: { marcoLogoCabecera = $0 })
+            }
+            // Spec 005 (RF-1): línea fija abajo; aparece con el fundido del arranque.
+            .safeAreaBar(edge: .bottom) {
+                LineaDePropinas(haInvitado: entorno.propinas.haInvitado) { hoja = .propinas }
+                    .opacity(contenidoVisible ? 1 : 0)
             }
             .toolbar(.hidden, for: .navigationBar)
         }
@@ -174,6 +181,8 @@ struct VistaPrincipal: View {
             VistaReprogramar(objetivo: .medicamento(medicamento))
         case .reprogramarAlternancia(let alternancia):
             VistaReprogramar(objetivo: .alternancia(alternancia))
+        case .propinas:
+            HojaDePropinas(modelo: entorno.propinas)
         }
     }
 
