@@ -49,8 +49,8 @@
 - `qlmanage` no sirve para PNG con transparencia (rellena de blanco): usar `scripts/renderizar-svg.swift`.
 - Al compilar, Xcode puede añadir claves al catálogo `InfoPlist.xcstrings` (p. ej. `CFBundleName`):
   `comprobar-textos.swift` avisa si alguna dice "TomaAlDia".
-- **El autor no quiere commits por ahora** (no tiene repositorio remoto creado). Para poder deshacer, antes de cada
-  cambio se copian los archivos a `.copias/<tarea>/` (ignorada por git).
+- Repositorio público: https://github.com/eivanponce/Toma-al-Dia (rama `main`, remoto por SSH). Licencia: todos los
+  derechos reservados. Commit y push solo cuando el autor lo pida.
 - Tras cambiar el icono e instalar encima desde Xcode, las notificaciones del iPhone muestran el icono
   vacío (caché de iOS) aunque la pantalla de inicio ya tenga el nuevo. Se arregla reiniciando el iPhone.
   No borrar la app (se pierden los datos). Confirmado el 2026-12-11.
