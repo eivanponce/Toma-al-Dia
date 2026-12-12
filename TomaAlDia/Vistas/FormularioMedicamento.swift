@@ -90,8 +90,7 @@ struct FormularioMedicamento: View {
                     .listRowBackground(Paleta.tarjeta.color)
                 }
             }
-            .navigationTitle(titulo)
-            .navigationBarTitleDisplayMode(.inline)
+            .tituloDeHoja(titulo)
             .scrollContentBackground(.hidden)
             .background(Paleta.fondo.color)
             .tint(Paleta.principal.color)

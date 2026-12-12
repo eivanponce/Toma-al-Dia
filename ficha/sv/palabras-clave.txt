@@ -1,0 +1,1 @@
+medicin,påminnelse,piller,alarm,dos,tabletter,schema,ibuprofen,paracetamol,läkemedel

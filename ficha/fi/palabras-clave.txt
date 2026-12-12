@@ -1,0 +1,1 @@
+lääke,muistutus,pillerit,herätys,annos,tabletit,aikataulu,ibuprofeeni,parasetamoli,lääkkeet

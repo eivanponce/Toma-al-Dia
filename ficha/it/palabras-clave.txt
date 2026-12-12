@@ -1,0 +1,1 @@
+farmaci,promemoria,pillola,sveglia,dose,medicine,orario,ibuprofene,paracetamolo,pastiglie

@@ -118,6 +118,15 @@ Este proyecto no es web: no se usa Chrome DevTools.
 - `TiendaStoreKitTests` está desactivado: con xcodebuild, `SKTestSession` falla en este entorno (SKInternalErrorDomain 3).
 - Textos: hablar de "invitar" y "apoyo", nunca de "donación" ni de "compra". Nada de enlaces a otros pagos en la app.
 
+## Publicación (spec 006)
+- Guía del autor con casillas: `docs/publicar-en-app-store.md`. Datos de la ficha y notas para el revisor:
+  `ficha/revision.md`; textos por idioma: `ficha/<idioma tienda>/`; propinas: `ficha/propinas.json`.
+- Páginas web (ayuda y privacidad, es/en) en `web/`, publicadas con `.github/workflows/pages.yml` (GitHub Pages).
+- `scripts/comprobar-version-final.sh` y `scripts/comprobar-ficha.swift` forman parte de `verificar.sh`.
+- Capturas de la tienda: `./scripts/capturas-tienda.sh [idioma…]` (iPhone 17 Pro Max, salida en `capturas-tienda/`).
+- Subida: `./scripts/subir-version.sh` (sube `CURRENT_PROJECT_VERSION` en `project.yml` antes de cada subida nueva).
+- Todo lo de desarrollo (datos de ejemplo, `ModoCaptura`, `TiendaDeEjemplo`) va dentro de `#if DEBUG`.
+
 ## Privacidad
 - Sin red propia: prohibido `URLSession`, SDKs de analítica o de crash reporting. Solo StoreKit (lo gestiona Apple).
 - Los datos (medicamentos e historial) viven solo en SwiftData, en el dispositivo.

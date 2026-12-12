@@ -24,6 +24,8 @@
 	<string>1.0</string>
 	<key>CFBundleVersion</key>
 	<string>1</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
 	<key>NSAlarmKitUsageDescription</key>
 	<string>Toma al Día usa alarmas para avisarte de tus tomas aunque el iPhone esté en silencio.</string>
 	<key>UIBackgroundModes</key>

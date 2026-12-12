@@ -52,3 +52,21 @@ struct Cabecera: View {
         .padding(.vertical, 6)
     }
 }
+
+extension View {
+    /// Título de una hoja que se reduce en lugar de cortarse con "…" en idiomas largos (spec 004, RNF-2).
+    func tituloDeHoja(_ titulo: LocalizedStringKey) -> some View {
+        navigationTitle(titulo)
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .principal) {
+                    Text(titulo)
+                        .font(.headline)
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.6)
+                        .foregroundStyle(Paleta.texto.color)
+                        .accessibilityAddTraits(.isHeader)
+                }
+            }
+    }
+}

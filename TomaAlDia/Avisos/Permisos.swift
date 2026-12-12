@@ -22,6 +22,10 @@ final class Permisos {
     }
 
     func actualizar() async {
+        #if DEBUG
+        // Spec 006: en las capturas de la tienda no se piden permisos ni se muestra su aviso.
+        if ModoCaptura.tienda { notificacionesConcedidas = true; alarmasConcedidas = true; return }
+        #endif
         let estado = await UNUserNotificationCenter.current().notificationSettings().authorizationStatus
         notificacionesConcedidas = [.authorized, .provisional, .ephemeral].contains(estado)
         alarmasConcedidas = AlarmManager.shared.authorizationState == .authorized

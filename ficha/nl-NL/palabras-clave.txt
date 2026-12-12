@@ -1,0 +1,1 @@
+medicijnen,herinnering,pillen,wekker,dosis,innemen,schema,ibuprofen,paracetamol,tabletten

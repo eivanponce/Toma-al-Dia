@@ -1,0 +1,1 @@
+remédio,lembrete,medicamento,alarme,dose,comprimido,horário,ibuprofeno,paracetamol,pílula

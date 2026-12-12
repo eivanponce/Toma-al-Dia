@@ -17,3 +17,6 @@ xcuserdata/
 
 # Copias de seguridad antes de cada cambio (el autor no quiere commits por ahora)
 .copias/
+
+# Capturas de la App Store generadas (spec 006): se regeneran con scripts/capturas-tienda.sh
+capturas-tienda/

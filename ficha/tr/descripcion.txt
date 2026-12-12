@@ -1,0 +1,14 @@
+Toma al Día her ilaç dozunu dakikası dakikasına hatırlatır, not almana gerek kalmaz.
+
+• Her gün sabit saatlerde, N saatte bir veya N günde, haftada ya da ayda bir.
+• Dönüşümlü: iki ilaç sırayla, örneğin 4 saatte bir ibuprofen ve parasetamol.
+• Her ilaç için bildirim ya da sessiz modda bile çalan gerçek bir alarm.
+• Geç mi kaldın? Tek dokunuşla yeniden planla, sonraki dozlar yeniden hesaplanır.
+• Her ilacın sonraki dozunu bir bakışta gör.
+• Açık ve koyu mod, 31 dil.
+
+Tam gizlilik: verilerin iPhone'unda kalır. Hesap, internet, reklam ve izleme yok.
+
+Ücretsiz. İşine yararsa uygulamadan geliştiriciye bir kahve ısmarlayabilirsin.
+
+Toma al Día bir hatırlatma aracıdır: tıbbi cihaz değildir ve bir sağlık uzmanının görüşünün yerini tutmaz.

@@ -115,8 +115,7 @@ struct FormularioAlternancia: View {
                     .listRowBackground(Paleta.tarjeta.color)
                 }
             }
-            .navigationTitle(alternanciaExistente == nil ? "titulo.nuevaAlternancia" : "titulo.editarAlternancia")
-            .navigationBarTitleDisplayMode(.inline)
+            .tituloDeHoja(alternanciaExistente == nil ? "titulo.nuevaAlternancia" : "titulo.editarAlternancia")
             .scrollContentBackground(.hidden)
             .background(Paleta.fondo.color)
             .tint(Paleta.principal.color)

@@ -17,8 +17,7 @@ struct HojaDePropinas: View {
             }
             .scrollContentBackground(.hidden)
             .background(Paleta.fondo.color)
-            .navigationTitle("propinas.titulo")
-            .navigationBarTitleDisplayMode(.inline)
+            .tituloDeHoja("propinas.titulo")
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) { Button("accion.cerrar") { cerrar() } }
             }

@@ -65,8 +65,7 @@ struct VistaReprogramar: View {
                 }
                 .listRowBackground(Paleta.tarjeta.color)
             }
-            .navigationTitle("titulo.reprogramar")
-            .navigationBarTitleDisplayMode(.inline)
+            .tituloDeHoja("titulo.reprogramar")
             .scrollContentBackground(.hidden)
             .background(Paleta.fondo.color)
             .tint(Paleta.principal.color)

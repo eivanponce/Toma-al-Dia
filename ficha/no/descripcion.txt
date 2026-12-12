@@ -1,0 +1,14 @@
+Toma al Día minner deg på hver dose medisin på minuttet, uten lapper.
+
+• Daglig til faste tider, hver N. time eller hver N. dag, uke eller måned.
+• Veksling: to medisiner etter tur, f.eks. ibuprofen og paracetamol hver 4. time.
+• Velg varsel eller en ekte alarm per medisin, som ringer selv på lydløs.
+• Forsinket? Planlegg på nytt med ett trykk, så beregnes neste doser på nytt.
+• Se neste dose for hver medisin med ett blikk.
+• Lyst og mørkt modus, på 31 språk.
+
+Fullt personvern: dataene dine blir på iPhonen. Ingen konto, intet internett, ingen reklame eller sporing.
+
+Gratis. Har du nytte av den, kan du spandere en kaffe på utvikleren i appen.
+
+Toma al Día er et påminnelsesverktøy: ikke medisinsk utstyr og ingen erstatning for helsepersonells vurdering.

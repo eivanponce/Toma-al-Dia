@@ -9,15 +9,21 @@ struct TomaAlDiaApp: App {
     @Environment(\.scenePhase) private var fase
 
     init() {
-        // "-datosDeEjemplo": base de datos en memoria con ejemplos (capturas y pruebas manuales).
+        // "-datosDeEjemplo": base de datos en memoria con ejemplos (capturas y pruebas manuales). Solo en desarrollo.
+        #if DEBUG
         let ejemplo = ProcessInfo.processInfo.arguments.contains("-datosDeEjemplo")
+        #else
+        let ejemplo = false
+        #endif
         let configuracion = ModelConfiguration(isStoredInMemoryOnly: ejemplo)
         do {
             contenedor = try ModelContainer(for: Medicamento.self, Alternancia.self, configurations: configuracion)
         } catch {
             fatalError("No se pudo abrir la base de datos: \(error)")
         }
+        #if DEBUG
         if ejemplo { DatosDeEjemplo.cargar(en: contenedor.mainContext, ahora: .now) }
+        #endif
         UNUserNotificationCenter.current().delegate = DelegadoDeNotificaciones.compartido
         _entorno = State(initialValue: EntornoApp(contexto: contenedor.mainContext))
     }

@@ -1,0 +1,506 @@
+{
+  "com.eivanponce.TomaAlDia.propina.cafe": {
+    "ca": {
+      "descripcion": "Convida'm a un cafè ☕",
+      "nombre": "Cafè"
+    },
+    "cs": {
+      "descripcion": "Pozvěte mě na kávu ☕",
+      "nombre": "Káva"
+    },
+    "da": {
+      "descripcion": "Giv mig en kop kaffe ☕",
+      "nombre": "Kaffe"
+    },
+    "de-DE": {
+      "descripcion": "Spendier mir einen Kaffee ☕",
+      "nombre": "Kaffee"
+    },
+    "el": {
+      "descripcion": "Κέρασέ με έναν καφέ ☕",
+      "nombre": "Καφές"
+    },
+    "en-US": {
+      "descripcion": "Buy me a coffee ☕",
+      "nombre": "Coffee"
+    },
+    "es-ES": {
+      "descripcion": "Invítame a un café ☕",
+      "nombre": "Café"
+    },
+    "fi": {
+      "descripcion": "Tarjoa minulle kahvi ☕",
+      "nombre": "Kahvi"
+    },
+    "fr-FR": {
+      "descripcion": "Offrez-moi un café ☕",
+      "nombre": "Café"
+    },
+    "hi": {
+      "descripcion": "मुझे एक कॉफ़ी पिलाएँ ☕",
+      "nombre": "कॉफ़ी"
+    },
+    "hr": {
+      "descripcion": "Častite me kavom ☕",
+      "nombre": "Kava"
+    },
+    "hu": {
+      "descripcion": "Hívj meg egy kávéra ☕",
+      "nombre": "Kávé"
+    },
+    "id": {
+      "descripcion": "Traktir saya kopi ☕",
+      "nombre": "Kopi"
+    },
+    "it": {
+      "descripcion": "Offrimi un caffè ☕",
+      "nombre": "Caffè"
+    },
+    "ja": {
+      "descripcion": "コーヒーをおごる ☕",
+      "nombre": "コーヒー"
+    },
+    "ko": {
+      "descripcion": "커피 한 잔 사 주기 ☕",
+      "nombre": "커피"
+    },
+    "ms": {
+      "descripcion": "Belanja saya kopi ☕",
+      "nombre": "Kopi"
+    },
+    "nl-NL": {
+      "descripcion": "Trakteer me op koffie ☕",
+      "nombre": "Koffie"
+    },
+    "no": {
+      "descripcion": "Spander en kaffe på meg ☕",
+      "nombre": "Kaffe"
+    },
+    "pl": {
+      "descripcion": "Postaw mi kawę ☕",
+      "nombre": "Kawa"
+    },
+    "pt-BR": {
+      "descripcion": "Me pague um café ☕",
+      "nombre": "Café"
+    },
+    "ro": {
+      "descripcion": "Fă-mi cinste cu o cafea ☕",
+      "nombre": "Cafea"
+    },
+    "ru": {
+      "descripcion": "Угостите меня кофе ☕",
+      "nombre": "Кофе"
+    },
+    "sk": {
+      "descripcion": "Pozvite ma na kávu ☕",
+      "nombre": "Káva"
+    },
+    "sv": {
+      "descripcion": "Bjud mig på kaffe ☕",
+      "nombre": "Kaffe"
+    },
+    "th": {
+      "descripcion": "เลี้ยงกาแฟฉันสักแก้ว ☕",
+      "nombre": "กาแฟ"
+    },
+    "tr": {
+      "descripcion": "Bana bir kahve ısmarla ☕",
+      "nombre": "Kahve"
+    },
+    "uk": {
+      "descripcion": "Пригостіть мене кавою ☕",
+      "nombre": "Кава"
+    },
+    "vi": {
+      "descripcion": "Mời tôi một ly cà phê ☕",
+      "nombre": "Cà phê"
+    },
+    "zh-Hans": {
+      "descripcion": "请我喝杯咖啡 ☕",
+      "nombre": "咖啡"
+    },
+    "zh-Hant": {
+      "descripcion": "請我喝杯咖啡 ☕",
+      "nombre": "咖啡"
+    }
+  },
+  "com.eivanponce.TomaAlDia.propina.cafeYCruasan": {
+    "ca": {
+      "descripcion": "Convida'm a un cafè ☕",
+      "nombre": "Cafè i croissant"
+    },
+    "cs": {
+      "descripcion": "Pozvěte mě na kávu ☕",
+      "nombre": "Káva a croissant"
+    },
+    "da": {
+      "descripcion": "Giv mig en kop kaffe ☕",
+      "nombre": "Kaffe og croissant"
+    },
+    "de-DE": {
+      "descripcion": "Spendier mir einen Kaffee ☕",
+      "nombre": "Kaffee und Croissant"
+    },
+    "el": {
+      "descripcion": "Κέρασέ με έναν καφέ ☕",
+      "nombre": "Καφές και κρουασάν"
+    },
+    "en-US": {
+      "descripcion": "Buy me a coffee ☕",
+      "nombre": "Coffee and croissant"
+    },
+    "es-ES": {
+      "descripcion": "Invítame a un café ☕",
+      "nombre": "Café y cruasán"
+    },
+    "fi": {
+      "descripcion": "Tarjoa minulle kahvi ☕",
+      "nombre": "Kahvi ja croissant"
+    },
+    "fr-FR": {
+      "descripcion": "Offrez-moi un café ☕",
+      "nombre": "Café et croissant"
+    },
+    "hi": {
+      "descripcion": "मुझे एक कॉफ़ी पिलाएँ ☕",
+      "nombre": "कॉफ़ी और क्रोसाँ"
+    },
+    "hr": {
+      "descripcion": "Častite me kavom ☕",
+      "nombre": "Kava i kroasan"
+    },
+    "hu": {
+      "descripcion": "Hívj meg egy kávéra ☕",
+      "nombre": "Kávé és croissant"
+    },
+    "id": {
+      "descripcion": "Traktir saya kopi ☕",
+      "nombre": "Kopi dan croissant"
+    },
+    "it": {
+      "descripcion": "Offrimi un caffè ☕",
+      "nombre": "Caffè e cornetto"
+    },
+    "ja": {
+      "descripcion": "コーヒーをおごる ☕",
+      "nombre": "コーヒーとクロワッサン"
+    },
+    "ko": {
+      "descripcion": "커피 한 잔 사 주기 ☕",
+      "nombre": "커피와 크루아상"
+    },
+    "ms": {
+      "descripcion": "Belanja saya kopi ☕",
+      "nombre": "Kopi dan croissant"
+    },
+    "nl-NL": {
+      "descripcion": "Trakteer me op koffie ☕",
+      "nombre": "Koffie en croissant"
+    },
+    "no": {
+      "descripcion": "Spander en kaffe på meg ☕",
+      "nombre": "Kaffe og croissant"
+    },
+    "pl": {
+      "descripcion": "Postaw mi kawę ☕",
+      "nombre": "Kawa i rogalik"
+    },
+    "pt-BR": {
+      "descripcion": "Me pague um café ☕",
+      "nombre": "Café e croissant"
+    },
+    "ro": {
+      "descripcion": "Fă-mi cinste cu o cafea ☕",
+      "nombre": "Cafea și croissant"
+    },
+    "ru": {
+      "descripcion": "Угостите меня кофе ☕",
+      "nombre": "Кофе и круассан"
+    },
+    "sk": {
+      "descripcion": "Pozvite ma na kávu ☕",
+      "nombre": "Káva a croissant"
+    },
+    "sv": {
+      "descripcion": "Bjud mig på kaffe ☕",
+      "nombre": "Kaffe och croissant"
+    },
+    "th": {
+      "descripcion": "เลี้ยงกาแฟฉันสักแก้ว ☕",
+      "nombre": "กาแฟและครัวซองต์"
+    },
+    "tr": {
+      "descripcion": "Bana bir kahve ısmarla ☕",
+      "nombre": "Kahve ve kruvasan"
+    },
+    "uk": {
+      "descripcion": "Пригостіть мене кавою ☕",
+      "nombre": "Кава і круасан"
+    },
+    "vi": {
+      "descripcion": "Mời tôi một ly cà phê ☕",
+      "nombre": "Cà phê và bánh sừng bò"
+    },
+    "zh-Hans": {
+      "descripcion": "请我喝杯咖啡 ☕",
+      "nombre": "咖啡和可颂"
+    },
+    "zh-Hant": {
+      "descripcion": "請我喝杯咖啡 ☕",
+      "nombre": "咖啡和可頌"
+    }
+  },
+  "com.eivanponce.TomaAlDia.propina.comida": {
+    "ca": {
+      "descripcion": "Convida'm a un cafè ☕",
+      "nombre": "Dinar"
+    },
+    "cs": {
+      "descripcion": "Pozvěte mě na kávu ☕",
+      "nombre": "Oběd"
+    },
+    "da": {
+      "descripcion": "Giv mig en kop kaffe ☕",
+      "nombre": "Frokost"
+    },
+    "de-DE": {
+      "descripcion": "Spendier mir einen Kaffee ☕",
+      "nombre": "Mittagessen"
+    },
+    "el": {
+      "descripcion": "Κέρασέ με έναν καφέ ☕",
+      "nombre": "Γεύμα"
+    },
+    "en-US": {
+      "descripcion": "Buy me a coffee ☕",
+      "nombre": "Lunch"
+    },
+    "es-ES": {
+      "descripcion": "Invítame a un café ☕",
+      "nombre": "Comida"
+    },
+    "fi": {
+      "descripcion": "Tarjoa minulle kahvi ☕",
+      "nombre": "Lounas"
+    },
+    "fr-FR": {
+      "descripcion": "Offrez-moi un café ☕",
+      "nombre": "Repas"
+    },
+    "hi": {
+      "descripcion": "मुझे एक कॉफ़ी पिलाएँ ☕",
+      "nombre": "दोपहर का खाना"
+    },
+    "hr": {
+      "descripcion": "Častite me kavom ☕",
+      "nombre": "Ručak"
+    },
+    "hu": {
+      "descripcion": "Hívj meg egy kávéra ☕",
+      "nombre": "Ebéd"
+    },
+    "id": {
+      "descripcion": "Traktir saya kopi ☕",
+      "nombre": "Makan siang"
+    },
+    "it": {
+      "descripcion": "Offrimi un caffè ☕",
+      "nombre": "Pranzo"
+    },
+    "ja": {
+      "descripcion": "コーヒーをおごる ☕",
+      "nombre": "ランチ"
+    },
+    "ko": {
+      "descripcion": "커피 한 잔 사 주기 ☕",
+      "nombre": "점심"
+    },
+    "ms": {
+      "descripcion": "Belanja saya kopi ☕",
+      "nombre": "Makan tengah hari"
+    },
+    "nl-NL": {
+      "descripcion": "Trakteer me op koffie ☕",
+      "nombre": "Lunch"
+    },
+    "no": {
+      "descripcion": "Spander en kaffe på meg ☕",
+      "nombre": "Lunsj"
+    },
+    "pl": {
+      "descripcion": "Postaw mi kawę ☕",
+      "nombre": "Obiad"
+    },
+    "pt-BR": {
+      "descripcion": "Me pague um café ☕",
+      "nombre": "Almoço"
+    },
+    "ro": {
+      "descripcion": "Fă-mi cinste cu o cafea ☕",
+      "nombre": "Prânz"
+    },
+    "ru": {
+      "descripcion": "Угостите меня кофе ☕",
+      "nombre": "Обед"
+    },
+    "sk": {
+      "descripcion": "Pozvite ma na kávu ☕",
+      "nombre": "Obed"
+    },
+    "sv": {
+      "descripcion": "Bjud mig på kaffe ☕",
+      "nombre": "Lunch"
+    },
+    "th": {
+      "descripcion": "เลี้ยงกาแฟฉันสักแก้ว ☕",
+      "nombre": "มื้อกลางวัน"
+    },
+    "tr": {
+      "descripcion": "Bana bir kahve ısmarla ☕",
+      "nombre": "Öğle yemeği"
+    },
+    "uk": {
+      "descripcion": "Пригостіть мене кавою ☕",
+      "nombre": "Обід"
+    },
+    "vi": {
+      "descripcion": "Mời tôi một ly cà phê ☕",
+      "nombre": "Bữa trưa"
+    },
+    "zh-Hans": {
+      "descripcion": "请我喝杯咖啡 ☕",
+      "nombre": "午餐"
+    },
+    "zh-Hant": {
+      "descripcion": "請我喝杯咖啡 ☕",
+      "nombre": "午餐"
+    }
+  },
+  "com.eivanponce.TomaAlDia.propina.granApoyo": {
+    "ca": {
+      "descripcion": "Convida'm a un cafè ☕",
+      "nombre": "Gran suport"
+    },
+    "cs": {
+      "descripcion": "Pozvěte mě na kávu ☕",
+      "nombre": "Velká podpora"
+    },
+    "da": {
+      "descripcion": "Giv mig en kop kaffe ☕",
+      "nombre": "Stor støtte"
+    },
+    "de-DE": {
+      "descripcion": "Spendier mir einen Kaffee ☕",
+      "nombre": "Große Unterstützung"
+    },
+    "el": {
+      "descripcion": "Κέρασέ με έναν καφέ ☕",
+      "nombre": "Μεγάλη υποστήριξη"
+    },
+    "en-US": {
+      "descripcion": "Buy me a coffee ☕",
+      "nombre": "Big support"
+    },
+    "es-ES": {
+      "descripcion": "Invítame a un café ☕",
+      "nombre": "Gran apoyo"
+    },
+    "fi": {
+      "descripcion": "Tarjoa minulle kahvi ☕",
+      "nombre": "Iso tuki"
+    },
+    "fr-FR": {
+      "descripcion": "Offrez-moi un café ☕",
+      "nombre": "Grand soutien"
+    },
+    "hi": {
+      "descripcion": "मुझे एक कॉफ़ी पिलाएँ ☕",
+      "nombre": "बड़ा सहयोग"
+    },
+    "hr": {
+      "descripcion": "Častite me kavom ☕",
+      "nombre": "Velika podrška"
+    },
+    "hu": {
+      "descripcion": "Hívj meg egy kávéra ☕",
+      "nombre": "Nagy támogatás"
+    },
+    "id": {
+      "descripcion": "Traktir saya kopi ☕",
+      "nombre": "Dukungan besar"
+    },
+    "it": {
+      "descripcion": "Offrimi un caffè ☕",
+      "nombre": "Grande supporto"
+    },
+    "ja": {
+      "descripcion": "コーヒーをおごる ☕",
+      "nombre": "大きな応援"
+    },
+    "ko": {
+      "descripcion": "커피 한 잔 사 주기 ☕",
+      "nombre": "큰 응원"
+    },
+    "ms": {
+      "descripcion": "Belanja saya kopi ☕",
+      "nombre": "Sokongan besar"
+    },
+    "nl-NL": {
+      "descripcion": "Trakteer me op koffie ☕",
+      "nombre": "Grote steun"
+    },
+    "no": {
+      "descripcion": "Spander en kaffe på meg ☕",
+      "nombre": "Stor støtte"
+    },
+    "pl": {
+      "descripcion": "Postaw mi kawę ☕",
+      "nombre": "Duże wsparcie"
+    },
+    "pt-BR": {
+      "descripcion": "Me pague um café ☕",
+      "nombre": "Grande apoio"
+    },
+    "ro": {
+      "descripcion": "Fă-mi cinste cu o cafea ☕",
+      "nombre": "Sprijin mare"
+    },
+    "ru": {
+      "descripcion": "Угостите меня кофе ☕",
+      "nombre": "Большая поддержка"
+    },
+    "sk": {
+      "descripcion": "Pozvite ma na kávu ☕",
+      "nombre": "Veľká podpora"
+    },
+    "sv": {
+      "descripcion": "Bjud mig på kaffe ☕",
+      "nombre": "Stort stöd"
+    },
+    "th": {
+      "descripcion": "เลี้ยงกาแฟฉันสักแก้ว ☕",
+      "nombre": "การสนับสนุนครั้งใหญ่"
+    },
+    "tr": {
+      "descripcion": "Bana bir kahve ısmarla ☕",
+      "nombre": "Büyük destek"
+    },
+    "uk": {
+      "descripcion": "Пригостіть мене кавою ☕",
+      "nombre": "Велика підтримка"
+    },
+    "vi": {
+      "descripcion": "Mời tôi một ly cà phê ☕",
+      "nombre": "Ủng hộ lớn"
+    },
+    "zh-Hans": {
+      "descripcion": "请我喝杯咖啡 ☕",
+      "nombre": "大力支持"
+    },
+    "zh-Hant": {
+      "descripcion": "請我喝杯咖啡 ☕",
+      "nombre": "大力支持"
+    }
+  }
+}

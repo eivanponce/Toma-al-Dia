@@ -81,6 +81,9 @@ struct VistaPrincipal: View {
             }
         }
         .onAppear(perform: empezarArranque)
+        #if DEBUG
+        .task { await abrirModoCaptura() }
+        #endif
         .onChange(of: fase) { _, nueva in
             // RF-16: si la app pasa a segundo plano a mitad, al volver se ve el estado final.
             if nueva == .background, animandoArranque { terminarArranque(animado: false) }
@@ -228,6 +231,19 @@ struct VistaPrincipal: View {
         // RF-17: los permisos del primer arranque se piden al terminar la animación.
         Task { await entorno.arranqueTerminado() }
     }
+
+    #if DEBUG
+    /// Spec 006 (RF-9): abre la pantalla de la captura cuando ha terminado la animación de arranque.
+    private func abrirModoCaptura() async {
+        guard ModoCaptura.formulario || ModoCaptura.propinas else { return }
+        try? await Task.sleep(for: .seconds(Arranque.duracionTotal + 0.4))
+        if ModoCaptura.formulario, let medicamento = sueltos.first(where: { $0.pauta?.admiteReprogramar == true }) {
+            hoja = .editarMedicamento(medicamento)
+        } else if ModoCaptura.propinas {
+            hoja = .propinas
+        }
+    }
+    #endif
 
     /// Hoja que se abre al cerrar la actual (rescate de RF-14 o reprogramar desde la edición).
     @State private var siguiente: Hoja?

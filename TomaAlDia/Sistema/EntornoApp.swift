@@ -21,7 +21,12 @@ final class EntornoApp {
         self.reloj = reloj
         self.permisos = Permisos()
         self.replanificador = Replanificador(contexto: contexto, notificaciones: notificaciones, alarmas: alarmas, reloj: reloj)
+        #if DEBUG
+        // Spec 006: la captura de propinas usa una tienda de ejemplo (StoreKit no usa el .storekit desde la terminal).
+        self.propinas = ModeloPropinas(tienda: ModoCaptura.propinas ? TiendaDeEjemplo() : TiendaStoreKit())
+        #else
         self.propinas = ModeloPropinas(tienda: TiendaStoreKit())
+        #endif
         // RF-7 y RF-10: recoger propinas aprobadas más tarde o sin terminar desde el arranque.
         self.propinas.empezarAEscuchar()
     }
@@ -40,6 +45,9 @@ final class EntornoApp {
     /// Al terminar la animación de arranque (o al saltarla).
     func arranqueTerminado() async {
         Arranque.terminado = true
+        #if DEBUG
+        if ModoCaptura.tienda { return }
+        #endif
         await permisos.pedirSiHaceFalta()
     }
 }

@@ -1,0 +1,14 @@
+Toma al Día nhắc bạn mỗi liều thuốc đúng từng phút, không cần ghi chép.
+
+• Hằng ngày vào giờ cố định, mỗi N giờ, hoặc mỗi N ngày, tuần hay tháng.
+• Xen kẽ: hai thuốc thay phiên nhau, ví dụ ibuprofen và paracetamol mỗi 4 giờ.
+• Chọn thông báo hoặc báo thức thật cho từng thuốc, vẫn đổ chuông khi im lặng.
+• Trễ giờ? Lên lịch lại chỉ với một chạm, các liều tiếp theo được tính lại.
+• Xem liều tiếp theo của từng thuốc trong nháy mắt.
+• Giao diện sáng và tối, 31 ngôn ngữ.
+
+Riêng tư tuyệt đối: dữ liệu ở lại trên iPhone của bạn. Không tài khoản, không internet, không quảng cáo hay theo dõi.
+
+Miễn phí. Nếu thấy hữu ích, bạn có thể mời nhà phát triển một ly cà phê trong ứng dụng.
+
+Toma al Día là công cụ nhắc nhở: không phải thiết bị y tế và không thay thế ý kiến của chuyên gia y tế.

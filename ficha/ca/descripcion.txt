@@ -1,0 +1,14 @@
+Toma al Día t'avisa al minut exacte de cada presa de la teva medicació, sense apuntar res.
+
+• Pautes diàries a hores fixes, cada N hores, o cada N dies, setmanes o mesos.
+• Alternances: dos medicaments que es tornen, per exemple ibuprofèn i paracetamol cada 4 hores.
+• Per a cada medicament, una notificació o una alarma de veritat que sona encara que l'iPhone estigui en silenci.
+• T'has endarrerit? Reprograma amb un toc i les preses següents es recalculen.
+• Veu d'un cop d'ull la propera presa de cada medicament.
+• Mode clar i fosc, en 31 idiomes.
+
+Privadesa total: les teves dades es queden al teu iPhone. Sense comptes, sense internet, sense anuncis ni seguiment.
+
+Gratis. Si et resulta útil, pots convidar l'autor a un cafè des de l'app.
+
+Toma al Día és una eina de recordatoris: no és un producte sanitari ni substitueix el criteri d'un professional de la salut.

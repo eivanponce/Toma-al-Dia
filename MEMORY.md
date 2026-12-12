@@ -10,6 +10,10 @@
 - **Spec 003-nombre-arranque-y-estetica: implementada** (2026-12-12). Los cuatro cambios aceptados por el autor en su
   iPhone: nombre "Toma al Día", cabecera propia (logo + nombre + "+"), paleta con los colores del logo (claro y
   oscuro, contraste WCAG con test) y pantalla de arranque con animación del logo a la cabecera (≤ 1 s).
+- **Fase 1 de la guía hecha** (2026-12-12): acuerdo de apps de pago aceptado, W-8BEN y certificado de estatus
+  extranjero activos; cuenta bancaria "en proceso" (el acuerdo se activará al verificarla).
+- **App creada en App Store Connect** (2026-12-12): nombre "Toma al Día" reservado, idioma principal español (España),
+  bundle ID `com.eivanponce.TomaAlDia` (registrado a mano como App ID explícito), SKU `tomaaldia`.
 - **Hoja de ruta para publicar** (decidida el 2026-12-12): 004 idiomas ✅ → 005 propinas ✅ → 006 publicación en la App Store (siguiente).
   - Negocio: app **gratis + "invítame a un café"** (propinas con compras de Apple: 0,99 / 2,99 / 4,99 €). Más adelante,
     funciones Pro a 1 € cada una o "Pro completo" a ~3,49 € con todas las futuras. Sin anuncios ni suscripción.
@@ -18,6 +22,8 @@
   - Categoría: Salud y forma física. Soporte y política de privacidad en GitHub Pages (sin exponer el email).
   - Constitución, principio 6 cambiado: código y docs en español; app multiidioma con el español como base.
   - Los sonidos son solo tonos: valen para todos los idiomas.
+- **Spec 006-publicacion en implementación** (plan aprobado; el autor hace los trámites guiado paso a paso) (2026-12-12): gratis, todos los países, publicación manual tras aprobar, capturas
+  y ficha en 31 idiomas, TestFlight solo interno, privacidad y ayuda en GitHub Pages (es/en), guía paso a paso.
 - **Spec 005-propinas: implementada y probada por el autor** (2026-12-12) desde Xcode con compras de prueba (2026-12-12): línea fija abajo "☕ Invítame a un café" (tras invitar, "❤️ Gracias por tu
   apoyo"), hoja con 4 importes (0,99 / 2,99 / 4,99 / 9,99 €) con el pago de Apple; nada de Bizum/PayPal dentro de la
   app (Apple no lo permite; fuera de la app sí). Principio 5 de la constitución ya ajustado (compras con StoreKit).

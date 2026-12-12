@@ -1,0 +1,14 @@
+A Toma al Día percre pontosan emlékeztet minden gyógyszeradagra, cetlik nélkül.
+
+• Naponta fix időpontokban, N óránként vagy N naponként, hetente, havonta.
+• Váltakozás: két gyógyszer felváltva, pl. ibuprofen és paracetamol 4 óránként.
+• Minden gyógyszerhez értesítés vagy valódi ébresztő, amely néma módban is szól.
+• Késésben vagy? Egy koppintással átütemezhetsz, a következő adagok újraszámolódnak.
+• Minden gyógyszer következő adagja egy pillantással.
+• Világos és sötét mód, 31 nyelven.
+
+Teljes adatvédelem: az adataid az iPhone-odon maradnak. Nincs fiók, internet, reklám vagy követés.
+
+Ingyenes. Ha hasznos, az appban meghívhatod a fejlesztőt egy kávéra.
+
+A Toma al Día emlékeztető eszköz: nem orvostechnikai eszköz, és nem helyettesíti egészségügyi szakember véleményét.
